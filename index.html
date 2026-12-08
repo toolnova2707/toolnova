@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="ToolNova offers simple free online tools: QR code generator, word counter, age calculator, percentage calculator, text case converter and image resizer.">
+<title>ToolNova — Free Online Tools</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2d;--line:#26324b;--text:#f4f7ff;--muted:#a9b4ca;--a:#8b7cff;--b:#35d6c4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 0,#29245a66,transparent 32%),var(--bg);color:var(--text);font:16px/1.55 system-ui,Arial,sans-serif}
+.wrap{width:min(1120px,92%);margin:auto}header{position:sticky;top:0;background:#0b1020ed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px);z-index:4}
+nav{height:70px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:22px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--b)}nav a{color:var(--muted);text-decoration:none;margin-left:20px;font-size:14px}
+.hero{text-align:center;padding:76px 0 46px}.pill{display:inline-block;border:1px solid #8b7cff66;background:#8b7cff18;color:#c9c3ff;border-radius:30px;padding:6px 12px;font-size:12px;font-weight:800;letter-spacing:1px}
+h1{font-size:clamp(38px,7vw,66px);line-height:1.05;letter-spacing:-2px;margin:20px 0 14px}.grad{background:linear-gradient(90deg,var(--b),#a89cff);color:transparent;background-clip:text}
+.hero p{max-width:650px;margin:auto;color:var(--muted);font-size:18px}.search{margin:28px auto 0;max-width:550px;display:flex;background:var(--panel);border:1px solid var(--line);padding:7px;border-radius:13px}.search input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);padding:10px;font-size:15px}
+section{padding:34px 0 62px}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:20px}.sectionhead h2{margin:0;font-size:26px}.sectionhead p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tool{background:linear-gradient(145deg,#151f35,#101727);border:1px solid var(--line);border-radius:16px;padding:20px;min-height:178px;display:flex;flex-direction:column;align-items:flex-start}
+.ico{width:44px;height:44px;border-radius:12px;background:#8b7cff20;display:grid;place-items:center;font-size:22px;margin-bottom:12px}.tool h3{margin:0 0 5px;font-size:17px}.tool p{margin:0;color:var(--muted);font-size:13px;flex:1}.open{margin-top:15px;color:var(--b);font-weight:800;font-size:13px;cursor:pointer;border:0;background:none;padding:0}
+.note{border:1px solid var(--line);background:#121a2d;border-radius:14px;padding:20px;color:var(--muted);font-size:14px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.modal{display:none;position:fixed;inset:0;background:#030611d9;z-index:10;padding:18px;overflow:auto}.modal.show{display:grid;place-items:center}.dialog{width:min(620px,100%);background:#121a2d;border:1px solid var(--line);border-radius:18px;padding:22px;position:relative}.close{float:right;background:#26324b;border:0;color:white;border-radius:8px;padding:7px 11px;cursor:pointer}
+label{display:block;font-size:13px;color:var(--muted);margin:14px 0 6px}textarea,input[type=text],input[type=number],input[type=date],input[type=file]{width:100%;background:#0b1020;border:1px solid var(--line);border-radius:9px;color:white;padding:11px;font:inherit}
+button.primary{border:0;border-radius:9px;background:linear-gradient(90deg,var(--a),#5a9dff);color:white;padding:11px 16px;font-weight:800;cursor:pointer;margin-top:12px}
+.result{margin-top:14px;padding:12px;background:#0b1020;border:1px solid var(--line);border-radius:9px;overflow-wrap:anywhere;white-space:pre-wrap}.result img{max-width:100%}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}nav a{margin-left:10px}.hero{padding-top:55px}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.navlinks a:nth-child(2){display:none}.sectionhead{display:block}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><div class="logo">Tool<span>Nova</span></div><div class="navlinks"><a href="#tools">Tools</a><a href="#about">About</a></div></nav></div></header>
+<main>
+<div class="hero wrap"><span class="pill">SIMPLE • FREE • USEFUL</span><h1>Everyday tasks,<br><span class="grad">made easier.</span></h1><p>Discover simple online tools that help you get things done. No account needed for these tools.</p><div class="search"><input id="search" placeholder="Search a tool..." aria-label="Search tools"></div></div>
+<section id="tools"><div class="wrap"><div class="sectionhead"><div><h2>Explore free tools</h2><p>Choose a tool to get started.</p></div></div>
+<div class="grid" id="grid">
+<article class="tool" data-name="qr code generator"><div class="ico">▦</div><h3>QR Code Generator</h3><p>Turn a link or short text into a QR code.</p><button class="open" data-tool="qr">Open tool →</button></article>
+<article class="tool" data-name="word counter"><div class="ico">≡</div><h3>Word Counter</h3><p>Count words, characters and sentences in text.</p><button class="open" data-tool="words">Open tool →</button></article>
+<article class="tool" data-name="age calculator"><div class="ico">🎂</div><h3>Age Calculator</h3><p>Calculate your age from your date of birth.</p><button class="open" data-tool="age">Open tool →</button></article>
+<article class="tool" data-name="percentage calculator"><div class="ico">％</div><h3>Percentage Calculator</h3><p>Find what percentage one number is of another.</p><button class="open" data-tool="percent">Open tool →</button></article>
+<article class="tool" data-name="case converter"><div class="ico">Aa</div><h3>Case Converter</h3><p>Convert text to uppercase, lowercase or title case.</p><button class="open" data-tool="case">Open tool →</button></article>
+<article class="tool" data-name="image resizer"><div class="ico">▧</div><h3>Image Resizer</h3><p>Resize an image in your browser and save a copy.</p><button class="open" data-tool="image">Open tool →</button></article>
+</div></div></section>
+<section id="about"><div class="wrap"><div class="note"><strong style="color:white">About ToolNova</strong><br>ToolNova is a starter collection of browser-based utilities. Your text and images for these tools are processed in your browser where practical. Always check important results before relying on them.</div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 ToolNova</span><span>Free tools for everyday tasks.</span></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="dialog"><button class="close" id="close" aria-label="Close">✕</button><h2 id="modalTitle">Tool</h2><div id="toolBody"></div></div></div>
+<script>
+const modal=document.getElementById('modal'),body=document.getElementById('toolBody'),title=document.getElementById('modalTitle');
+const templates={
+qr:['QR Code Generator',`<label>Enter a website link or text</label><input id="qrText" type="text" placeholder="https://example.com"><button class="primary" id="makeQr">Generate QR</button><div class="result" id="qrResult">Your QR code will appear here.</div><small style="color:#a9b4ca">QR image generation uses an external service. Do not enter private information.</small>`],
+words:['Word Counter',`<label>Paste your text</label><textarea id="wordText" rows="6" placeholder="Start typing..."></textarea><div class="result" id="wordResult">Words: 0 · Characters: 0 · Sentences: 0</div>`],
+age:['Age Calculator',`<label>Date of birth</label><input id="dob" type="date"><button class="primary" id="calcAge">Calculate age</button><div class="result" id="ageResult">Your age will appear here.</div>`],
+percent:['Percentage Calculator',`<label>Part</label><input id="part" type="number" placeholder="e.g. 45"><label>Whole</label><input id="whole" type="number" placeholder="e.g. 60"><button class="primary" id="calcPercent">Calculate</button><div class="result" id="percentResult">Result will appear here.</div>`],
+case:['Case Converter',`<label>Your text</label><textarea id="caseText" rows="5" placeholder="Type or paste text..."></textarea><button class="primary" id="upper">UPPERCASE</button> <button class="primary" id="lower">lowercase</button> <button class="primary" id="titlecase">Title Case</button><div class="result" id="caseResult"></div>`],
+image:['Image Resizer',`<label>Choose an image</label><input id="imageFile" type="file" accept="image/*"><label>Width in pixels</label><input id="imageWidth" type="number" min="1" max="5000" value="800"><button class="primary" id="resizeImage">Resize & preview</button><div class="result" id="imageResult">Choose an image to begin.</div>`]
+};
+function showTool(key){const t=templates[key];if(!t)return;title.textContent=t[0];body.innerHTML=t[1];modal.classList.add('show');
+if(key==='words'){document.getElementById('wordText').addEventListener('input',e=>{const s=e.target.value;const w=s.trim()?s.trim().split(/\s+/).length:0;document.getElementById('wordResult').textContent=`Words: ${w} · Characters: ${s.length} · Sentences: ${(s.match(/[.!?]+/g)||[]).length}`})}
+if(key==='qr')document.getElementById('makeQr').onclick=()=>{const v=document.getElementById('qrText').value.trim(),r=document.getElementById('qrResult');if(!v){r.textContent='Please enter a link or text.';return}const img=document.createElement('img');img.alt='Generated QR code';img.src='https://api.qrserver.com/v1/create-qr-code/?size=220x220&data='+encodeURIComponent(v);r.replaceChildren(img)}
+if(key==='age')document.getElementById('calcAge').onclick=()=>{const d=new Date(document.getElementById('dob').value),now=new Date(),r=document.getElementById('ageResult');if(!document.getElementById('dob').value||d>now){r.textContent='Please choose a valid date in the past.';return}let y=now.getFullYear()-d.getFullYear(),m=now.getMonth()-d.getMonth(),day=now.getDate()-d.getDate();if(day<0){m--;day+=new Date(now.getFullYear(),now.getMonth(),0).getDate()}if(m<0){y--;m+=12}r.textContent=`You are ${y} years, ${m} months and ${day} days old.`}
+if(key==='percent')document.getElementById('calcPercent').onclick=()=>{const p=Number(document.getElementById('part').value),w=Number(document.getElementById('whole').value),r=document.getElementById('percentResult');r.textContent=document.getElementById('whole').value===''||w===0?'Enter a non-zero whole number.':`${(p/w*100).toFixed(2)}%`}
+if(key==='case'){const t=document.getElementById('caseText'),r=document.getElementById('caseResult');document.getElementById('upper').onclick=()=>r.textContent=t.value.toUpperCase();document.getElementById('lower').onclick=()=>r.textContent=t.value.toLowerCase();document.getElementById('titlecase').onclick=()=>r.textContent=t.value.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())}
+if(key==='image')document.getElementById('resizeImage').onclick=()=>{const f=document.getElementById('imageFile').files[0],w=Number(document.getElementById('imageWidth').value),r=document.getElementById('imageResult');if(!f||!w||w<1||w>5000){r.textContent='Choose an image and enter a width from 1 to 5000.';return}const url=URL.createObjectURL(f),im=new Image();im.onload=()=>{const c=document.createElement('canvas'),h=Math.round(im.height*w/im.width);c.width=w;c.height=h;c.getContext('2d').drawImage(im,0,0,w,h);c.toBlob(blob=>{const out=URL.createObjectURL(blob),a=document.createElement('a');a.href=out;a.download='toolnova-resized.png';a.textContent='Download resized image';r.replaceChildren(document.createTextNode(`${w} × ${h} pixels · `),a,document.createElement('br'));const preview=document.createElement('img');preview.src=out;preview.alt='Resized preview';r.append(preview);URL.revokeObjectURL(url)},'image/png')};im.src=url}
+}
+document.querySelectorAll('[data-tool]').forEach(b=>b.addEventListener('click',()=>showTool(b.dataset.tool)));
+document.getElementById('close').onclick=()=>modal.classList.remove('show');modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
+document.getElementById('search').addEventListener('input',e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('.tool').forEach(c=>c.style.display=c.dataset.name.includes(q)?'flex':'none')});
+</script>
+</body></html>
